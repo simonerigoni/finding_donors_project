@@ -57,11 +57,11 @@ It is also possible to run manually the individual tools:
 
 ## Testing
 
-Tests are implemented using `pytest` and coverage is tracked with `pytest-cov`. The coverage report is generated locally and is also shown in the CI job summary.
+Tests are implemented using `pytest` and coverage is tracked with `pytest-cov`. Locally, `pytest --cov --cov-report=html` writes an HTML report to `htmlcov/` (gitignored); open `htmlcov/index.html` in a browser. The same report is published at <https://simonerigoni.github.io/finding_donors_project/> after each push to `main`. A coverage table is also shown in the CI job summary.
 
 It is also possible to run manually the individual tests:
 
-- `uv run pytest`
+- `uv run pytest tests -v --durations=0 --cov --cov-report=html`
 - `uv run pytest tests/test_dummy.py::test_dummy`
 
 ## Running the code
