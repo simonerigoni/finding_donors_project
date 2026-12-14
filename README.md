@@ -17,7 +17,7 @@ This project is part of The [Udacity](https://eu.udacity.com/) Data Scientist Na
     
 The goal of this project is to apply Supervised learning techniques on data collected for the U.S. census to help CharityML (a fictitious charity organization) to identify people most likely to donate to their cause. From Udacity a template code was provided in the `finding_donors.ipynb` notebook and the `visuals.py` module which is some out-of-the-box code needed for visualizations. 
 
-## Software and libraries
+## Software and Libraries
 
 This project uses Python 3.15 and the most important packages are:
 
@@ -96,7 +96,7 @@ Finally I have extracted the feature importance:
 
 In the [TODO.md](TODO.md) file you can find the list of tasks and ongoing activities.
 
-## Licensing and acknowledgements
+## Licensing and Acknowledgements
 
 Have a look at [LICENSE.md](LICENSE.md) and many thanks to [Udacity](https://eu.udacity.com/) for the dataset.
 
