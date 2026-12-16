@@ -18,7 +18,7 @@ From the root of the repository, after `uv sync`:
 - `tests/utils/test_setup.py`: `create_folders` creates the default folders and the test folder.
 - `tests/utils/test_visuals.py`: the distribution, evaluation and feature plots.
 
-`tests/test_config.py` also has an `if __name__ == "__main__":` block, which is tested too.
+`src/config.py` also has an `if __name__ == "__main__":` block, which is tested too.
 
 ## Fixtures
 
