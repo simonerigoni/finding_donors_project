@@ -4,8 +4,16 @@ import runpy
 
 import pytest
 
+import src.config as config
+
+
+def test_config_constants():
+    assert config.PROJECT_NAME == "finding_donors_project"
+
+
 # Printed by `python -m src.config`, in definition order.
 CONSTANTS = [
+    "PROJECT_NAME",
     "DATA_FOLDER",
     "IMAGES_FOLDER",
     "BETA",
